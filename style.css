@@ -1,0 +1,64 @@
+:root {
+    --neon-blue: #00f3ff;
+    --dark-bg: #050505;
+}
+
+body {
+    background-color: var(--dark-bg);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: white;
+    overflow-x: hidden;
+}
+
+.neon-text {
+    color: white;
+    text-shadow: 0 0 10px var(--neon-blue), 0 0 20px var(--neon-blue);
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.border-neon {
+    border: 1px solid var(--neon-blue) !important;
+    box-shadow: 0 0 10px var(--neon-blue);
+}
+
+.btn-neon {
+    background: transparent;
+    color: var(--neon-blue);
+    border: 1px solid var(--neon-blue);
+    box-shadow: 0 0 10px var(--neon-blue);
+}
+
+.btn-neon:hover {
+    background: var(--neon-blue);
+    color: black;
+}
+
+.weather-card {
+    background: rgba(0, 0, 0, 0.8);
+    border: 2px solid var(--neon-blue);
+    border-radius: 15px;
+    padding: 20px;
+    position: relative;
+    box-shadow: 0 0 20px rgba(0, 243, 255, 0.3);
+    max-width: 300px;
+    animation: fadeIn 0.5s ease-in;
+}
+
+.temp-main {
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+.close-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    cursor: pointer;
+    color: var(--neon-blue);
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
